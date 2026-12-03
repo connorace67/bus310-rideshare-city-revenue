@@ -1,5 +1,8 @@
 # Which City Drives RideShare Revenue, and Why?
 
+> **Final submission:** this project now lives in the course template fork, with the live dashboard and the instructor's required layout: **[connorace67/bju-bus-310-template-repo](https://github.com/connorace67/bju-bus-310-template-repo)**. This repo is kept as the original working history.
+
+
 **BUS 310 Business Intelligence & Statistics: Final Project** · Connor Hairgrove
 *Splitting a four-city revenue gap into "more trips" and "more revenue per trip", using SQL and statistics written by hand in Python.*
 
